@@ -1,0 +1,15 @@
+REPORTE DE LA SEMANA 2026-11-29
+  ========================================
+  Origen: manual
+  Dinero de la semana ... S/   200.00
+  Comida ................ S/    80.00
+  Pasaje ................ S/    40.00
+  Copias ................ S/    10.00
+  Gastos imprevistos .... S/    80.00
+  ----------------------------------------
+  Total gastado ......... S/   210.00
+  Te queda .............. S/   -10.00
+
+  Uso del dinero  ████████████████████  105.00%
+  ⚠ Gastaste S/ 10.00 más de lo que tenías.
+
